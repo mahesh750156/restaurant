@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="South Spice Kitchen — Authentic South Indian restaurant serving Idly, Dosa, Pongal, and more in Chennai.">
+  <title>South Spice Kitchen | Authentic South Indian Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preconnect" href="https://images.pexels.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Critical: keep all sections visible even if JS/CSS animations fail */
+    main, .section, .hero, .footer, .reveal {
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+    .hero-content, .hero-title, .hero-subtitle, .hero-tag, .hero-actions {
+      opacity: 1 !important;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    PLACEHOLDER CONTENT — replace for your client:
+    Restaurant: South Spice Kitchen
+    Phone: +91 44 2345 6789
+    WhatsApp: https://wa.me/914423456789
+    Address: 42, Anna Salai, T. Nagar, Chennai – 600017, Tamil Nadu, India
+  -->
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 8v16M10 14h12M10 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">South Spice <em>Kitchen</em></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#specials" class="nav-link">Specials</a></li>
+        <li><a href="#booking" class="nav-link">Book Table</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-cta">
+          <a href="https://wa.me/914423456789?text=Hi%2C%20I%20would%20like%20to%20place%20an%20order" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Order Online</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-label="Welcome">
+      <div class="hero-bg" aria-hidden="true">
+        <img
+          src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop"
+          alt="South Indian dosa and breakfast spread"
+          fetchpriority="high"
+          width="1920"
+          height="1080">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <p class="hero-tag">Authentic South Indian Cuisine</p>
+        <h1 class="hero-title">Taste the Tradition of <span>South India</span></h1>
+        <p class="hero-subtitle">Fresh Idly, crispy Dosa, comforting Pongal, and homestyle meals — served with warmth every day.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">View Menu</a>
+          <a href="#booking" class="btn btn-outline">Book a Table</a>
+        </div>
+      </div>
+      <a href="#menu" class="hero-scroll" aria-label="Scroll to menu">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-tag">Our Menu</p>
+          <h2 id="menu-heading" class="section-title">South Indian Favorites</h2>
+          <p class="section-desc">Handcrafted daily with traditional recipes and the finest local ingredients.</p>
+        </header>
+
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="mayur-roxan-SoXHSiyWNKQ-unsplash.jpg" alt="Steamed idly with sambar and coconut chutney" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>Idly</h3>
+              <p>Soft steamed rice cakes — light, fluffy, and served with sambar & chutney.</p>
+              <span class="price">₹40</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="zoshua-colah-VIqcVqZ1uxM-unsplash.jpg" alt="Crispy golden masala dosa with chutney" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>Masala Dosa</h3>
+              <p>Golden crispy crepe filled with spiced potato masala and coconut chutney.</p>
+              <span class="price">₹80</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Ven pongal with ghee, pepper, and cashews" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>Ven Pongal</h3>
+              <p>Comforting rice-lentil porridge tempered with ghee, pepper, and cashews.</p>
+              <span class="price">₹60</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="raghavendra-mithare-hqRBbhRgfJo-unsplash.jpg" alt="Fluffy poori with spiced potato masala" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>Poori Masala</h3>
+              <p>Fluffy deep-fried bread paired with rich, spiced potato kurma (2 pcs).</p>
+              <span class="price">₹70</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="pexels-kunal-lakhotia-781256899-37421009.jpg" alt="Crispy medu vadai fritters with chutney" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>Medu Vadai</h3>
+              <p>Crunchy urad dal fritters with a soft center — perfect with filter coffee (2 pcs).</p>
+              <span class="price">₹35</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="saktheeswaran-govindarajan-yCIcDyKm440-unsplash.jpg" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>South Indian Meals</h3>
+              <p>Full thali with rice, sambar, rasam, poriyal, curd, papad, and pickle.</p>
+              <span class="price">₹120</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card-img">
+              <img src="pexels-akshata-bablad-70197996-16128085.jpg" alt="South Indian filter coffee in davara tumbler" loading="lazy" width="800" height="600">
+            </div>
+            <div class="menu-card-body">
+              <h3>Filter Coffee</h3>
+              <p>Strong decoction brewed in brass filter — frothy, aromatic, and authentic.</p>
+              <span class="price">₹25</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=900&h=700&fit=crop" alt="Warm interior of South Spice Kitchen restaurant" loading="lazy" width="900" height="700">
+          <div class="about-badge">
+            <span class="about-badge-num">15+</span>
+            <span class="about-badge-text">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="section-tag">About Us</p>
+          <h2 id="about-heading" class="section-title">A Home for South Indian Flavors</h2>
+          <p>At South Spice Kitchen, we bring the warmth of a Tamil home kitchen to every plate. Our chefs use time-honored recipes passed down through generations — grinding fresh batter at dawn and simmering sambar slow and steady.</p>
+          <p>From sunrise breakfasts of steaming idly to hearty lunch meals on banana leaves, every dish is made with love, local produce, and zero shortcuts.</p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-num">15+</span>
+              <span class="stat-label">Years Serving</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Dishes Daily</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">1000+</span>
+              <span class="stat-label">Happy Guests</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section specials-section" id="specials" aria-labelledby="specials-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-tag">Chef's Picks</p>
+          <h2 id="specials-heading" class="section-title">Special Dishes</h2>
+          <p class="section-desc">Limited-time creations and house signatures you won't want to miss.</p>
+        </header>
+
+        <div class="specials-grid">
+          <article class="special-card reveal">
+            <span class="badge">Chef's Special</span>
+            <div class="special-card-img">
+              <img src="pexels-jack-baghel-2199968-20422121.jpg" alt="Ghee roast dosa with red chutney" loading="lazy" width="800" height="600">
+            </div>
+            <div class="special-card-body">
+              <h3>Ghee Roast Dosa</h3>
+              <p>Paper-thin dosa brushed with pure ghee, served with spicy red chutney and podi.</p>
+              <span class="price">₹110</span>
+            </div>
+          </article>
+
+          <article class="special-card reveal">
+            <span class="badge">Weekend Only</span>
+            <div class="special-card-img">
+              <img src="https://images.pexels.com/photos/9609839/pexels-photo-9609839.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Mini tiffin platter with assorted items" loading="lazy" width="800" height="600">
+            </div>
+            <div class="special-card-body">
+              <h3>Grand Tiffin Platter</h3>
+              <p>Idly, mini dosa, vadai, pongal, kesari, and coffee — the ultimate South Indian feast.</p>
+              <span class="price">₹180</span>
+            </div>
+          </article>
+
+          <article class="special-card reveal">
+            <span class="badge">Sweet Special</span>
+            <div class="special-card-img">
+              <img src="rava-kesari-sweet-dish-rava-kesari-sweet-dish-served-banana-leaf-276401139.webp" alt="Kesari sweet semolina dessert" loading="lazy" width="800" height="600">
+            </div>
+            <div class="special-card-body">
+              <h3>Kesari</h3>
+              <p>Golden semolina halwa infused with saffron, ghee, and roasted cashews.</p>
+              <span class="price">₹45</span>
+            </div>
+          </article>
+
+          <article class="special-card reveal">
+            <span class="badge">Bestseller</span>
+            <div class="special-card-img">
+              <img src="podi-idli.jpg" alt="Podi idly with ghee and gun powder" loading="lazy" width="800" height="600">
+            </div>
+            <div class="special-card-body">
+              <h3>Podi Idly</h3>
+              <p>Idly tossed in aromatic gun powder masala with ghee — bold, fiery, unforgettable.</p>
+              <span class="price">₹55</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking" aria-labelledby="booking-heading">
+      <div class="container booking-wrapper">
+        <div class="booking-info reveal">
+          <p class="section-tag">Reservations</p>
+          <h2 id="booking-heading" class="section-title">Book Your Table</h2>
+          <p>Reserve a table for breakfast, lunch, or dinner. We'll confirm your booking via call or WhatsApp shortly.</p>
+          <ul class="booking-features">
+            <li>Walk-ins welcome — booking recommended on weekends</li>
+            <li>Groups up to 20 guests accommodated</li>
+            <li>Call us: <a href="tel:+914423456789">+91 44 2345 6789</a></li>
+          </ul>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+              <span class="error-msg" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+91 98765 43210">
+              <span class="error-msg" id="phoneError"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@email.com">
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Date <span aria-hidden="true">*</span></label>
+              <input type="date" id="date" name="date" required>
+              <span class="error-msg" id="dateError"></span>
+            </div>
+            <div class="form-group">
+              <label for="time">Time <span aria-hidden="true">*</span></label>
+              <input type="time" id="time" name="time" required>
+              <span class="error-msg" id="timeError"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guests">Number of Guests <span aria-hidden="true">*</span></label>
+            <select id="guests" name="guests" required>
+              <option value="">Select guests</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="7-10">7–10 Guests</option>
+              <option value="11+">11+ Guests</option>
+            </select>
+            <span class="error-msg" id="guestsError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="requests">Special Requests</label>
+            <textarea id="requests" name="requests" rows="3" placeholder="High chair, birthday setup, dietary needs..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+          <p class="form-note">We'll confirm via call or WhatsApp. No payment required to reserve.</p>
+
+          <div class="form-success" id="formSuccess" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <p><strong>Booking request sent!</strong> We'll contact you shortly to confirm.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-tag">Testimonials</p>
+          <h2 id="reviews-heading" class="section-title">What Our Guests Say</h2>
+        </header>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"The crispiest dosa I've had outside my grandmother's kitchen. Filter coffee is perfection — we come every Sunday without fail."</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">PR</span>
+              <cite>Priya Raman</cite>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Authentic pongal and vadai that taste like home. Staff are warm, prices are fair, and the banana-leaf meals are outstanding."</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">AK</span>
+              <cite>Arjun Krishnan</cite>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Booked a table for 8 on a busy Saturday — seamless service. Ghee roast dosa and kesari are must-tries. Highly recommend!"</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">SM</span>
+              <cite>Meera Subramanian</cite>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-tag">Visit Us</p>
+          <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <h3>Phone</h3>
+                <a href="tel:+914423456789">+91 44 2345 6789</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <h3>Address</h3>
+                <p>42, Anna Salai, T. Nagar<br>Chennai – 600017, Tamil Nadu, India</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3>Hours</h3>
+                <p>Mon – Sun: 7:00 AM – 10:00 PM<br>Breakfast: 7 AM – 11 AM</p>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="https://wa.me/914423456789?text=Hi%2C%20I%20would%20like%20to%20place%20an%20order" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Chat on WhatsApp
+              </a>
+              <a href="https://wa.me/914423456789?text=Hi%2C%20I%20would%20like%20to%20place%20an%20order" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Order Online</a>
+            </div>
+          </div>
+
+          <div class="map-wrapper reveal">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.955509374093!2d80.234234!3d13.041759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52679e8b8b8b8b%3A0x0!2sT.%20Nagar%2C%20Chennai!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              title="South Spice Kitchen location on Google Maps"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo logo-footer">
+          <span class="logo-text">South Spice <em>Kitchen</em></span>
+        </a>
+        <p>Authentic South Indian flavors, served fresh daily.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.13C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z" stroke="currentColor" stroke-width="2"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#specials">Specials</a></li>
+          <li><a href="#booking">Book Table</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><a href="tel:+914423456789">+91 44 2345 6789</a></p>
+        <p>42, Anna Salai, T. Nagar<br>Chennai – 600017</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 South Spice Kitchen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/914423456789?text=Hi%2C%20I%20would%20like%20to%20place%20an%20order" class="float-order" target="_blank" rel="noopener noreferrer" aria-label="Order now on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4H6z" stroke="currentColor" stroke-width="2"/><path d="M3 6h18M16 10a4 4 0 01-8 0" stroke="currentColor" stroke-width="2"/></svg>
+    <span>Order Now</span>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
